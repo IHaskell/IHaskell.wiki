@@ -7,6 +7,9 @@ The working directory of the scripts defaults to wherever you're running the ipy
 
 ## In-notebook settings:
 
+### Enable/disable GHC extensions
+Example: `:extension DataKinds NoExtendedDefaultRules`
+
 ### :set [no-]show-types
 Default off. Shows types of return values (similar to :set +t in ghci)
 
