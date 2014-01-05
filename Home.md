@@ -10,7 +10,7 @@ Default off. Shows types of return values (similar to :set +t in ghci)
 ### :set [no-]lint
 Default on, uses HLint to show suggestions for improvements.
 
-![](http://i.imgur.com/MxxXIgZ.png)
+![](http://i.imgur.com/NAOtNBY.png)
 
 ### :set [no-]use-svg
 Default on, images shown as SVG (cannot be resized). 
