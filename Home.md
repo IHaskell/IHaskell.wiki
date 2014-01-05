@@ -5,6 +5,26 @@ IHaskell looks for notebook files (with the extension .ipynb) in `~/.ihaskell/no
 
 The working directory of the scripts defaults to wherever you're running the ipython instance from. You can change that via `:!cd my_new_dir`.
 
+## Shelling out
+You can run simple shell commands with `:!cmd`, for example `:!cd /`. The shell is persistent (ie. if you `cd` somewhere in one cell, and `ls` in the next, it will be in the directory you went to). 
+
+If you want to include values from Haskell, you can do one of:
+
+```haskell
+_ <- [myQQ| blah
+    blah
+    blah |] -- calls quoteExp myQQ
+```
+
+or
+
+```haskell
+[myQQ| blah
+    blah
+    blah |] -- calls quoteDec myQQ?
+```
+
+
 ## In-notebook settings:
 
 ### Enable/disable GHC extensions
