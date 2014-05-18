@@ -1,5 +1,10 @@
 # Using IHaskell
 
+## IPython
+IHaskell is based upon the IPython architecture and frontend, so learning about that will help. You can write your own extensions using the IPython javascript API, for instance. Use `h` to learn more about the modal interface IHaskell/IPython provides.
+
+IHaskell adds a few features on top of the IPython frontends, such as automatic character concealing (typing `->` yields an arrow) and input cell folding (via the left and right arrow keys, or the buttons). If input cell folding isn't showing up, you can explicitly enable it via the "Cell Toolbar" (select 'Hiding').
+
 ## Directories
 IHaskell looks for notebook files (with the extension .ipynb) in `~/.ihaskell/notebooks` by default. You can change that via `ihaskell notebook --serve=directory` or equivalent `ihaskell notebook -s directory`.
 
@@ -13,6 +18,18 @@ If you want to include values from Haskell, you can use a quasiquoter (via `:set
 let x = "foo bar" in [sh| cat $x |]
 ```
 
+## IHaskell Directives
+
+Many of the directives are shared with GHCi for the sake of convenience, though they do *not* necessarily behave in the exact same ways.
+
+### :set, :ext, :opt
+Use `:set` to set flags (like GHCi `set`) and `:ext` to enable or disable extensions. (See below for more detail). `:opt` can be used to set IHaskell-specific options, such as `:set no-pager`.
+
+### :type
+`:type` or `:t` is similar to that in GHCi, and shows the type of an expression.
+
+### :kind
+`:kind` or `:k` is similar to that in GHCi, and shows the kind of a type. However, `:kind!` is not available at the moment; file an issue if that is important to you.
 
 ## In-notebook settings:
 
