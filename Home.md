@@ -8,20 +8,9 @@ The working directory of the scripts defaults to wherever you're running the ipy
 ## Shelling out
 You can run simple shell commands with `:!cmd`, for example `:!cd /`. The shell is persistent (ie. if you `cd` somewhere in one cell, and `ls` in the next, it will be in the directory you went to). 
 
-If you want to include values from Haskell, you can do one of:
-
+If you want to include values from Haskell, you can use a quasiquoter (via `:set -XQuasiQuotes`). For instance, using `System.ShQQ`, you could write something like
 ```haskell
-_ <- [myQQ| blah
-    blah
-    blah |] -- calls quoteExp myQQ
-```
-
-or
-
-```haskell
-[myQQ| blah
-    blah
-    blah |] -- calls quoteDec myQQ?
+let x = "foo bar" in [sh| cat $x |]
 ```
 
 
@@ -29,6 +18,10 @@ or
 
 ### Enable/disable GHC extensions
 Example: `:extension DataKinds NoExtendedDefaultRules`
+Alternative: `:set -XDataKinds -XNoExtendedDefaultRules`
+
+### Set Dynamic flags
+You can use `:set` in a similar manner to GHCi, e.g., `set -XDataKinds`.
 
 ### :set [no-]show-types
 Default off. Shows types of return values (similar to `:set +t` in GHCi).
@@ -49,3 +42,6 @@ Default off. By default, errors due to evaluating expressions that don't have a 
 When clicked, it displays the whole `Show` error message.
 
 To disable this and just show the error message by default (no button), use `:set show-errors`.
+
+### :set [no-]pager
+Default on. By default, things such as `:info` and `:doc` go to the IPython pager. However, if you'd like them to persist, you can instead direct them into the output area of the cell via `:set no-pager`.
