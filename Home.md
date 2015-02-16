@@ -54,7 +54,7 @@ Default off. By default, errors due to evaluating expressions that don't have a 
 [](http://i.imgur.com/tV1bwju.png)
 When clicked, it displays the whole `Show` error message.
 
-To disable this and just show the error message by default (no button), use `:set show-errors`.
+To disable this and just show the error message by default (no button), use `:opt show-errors`.
 
 ### :opt [no-]pager
-Default on. By default, things such as `:info` and `:doc` go to the IPython pager. However, if you'd like them to persist, you can instead direct them into the output area of the cell via `:set no-pager`.
+Default on. By default, things such as `:info` and `:doc` go to the IPython pager. However, if you'd like them to persist, you can instead direct them into the output area of the cell via `:opt no-pager`.
