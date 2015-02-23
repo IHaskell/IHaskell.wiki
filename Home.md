@@ -1,3 +1,8 @@
+# Exemplary IHaskell Notebooks
+
+- [CaffeGraph Demo](http://nbviewer.ipython.org/gist/anonymous/115cc761db1a0d290726)<br>
+  a Haskell DSL for deep learning networks
+
 # Using IHaskell
 
 ## IPython
