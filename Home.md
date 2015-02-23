@@ -2,6 +2,8 @@
 
 - [CaffeGraph Demo](http://nbviewer.ipython.org/gist/anonymous/115cc761db1a0d290726)<br>
   a Haskell DSL for deep learning networks
+- [Haskell and cosmology](http://nbviewer.ipython.org/github/houshuang/astro-haskell/blob/stian/notebooks/angular%20diameter%20distance.ipynb)<br>
+  Using units and dimensions in a type-checked fashion, also some graphs
 
 # Using IHaskell
 
