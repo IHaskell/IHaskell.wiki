@@ -6,6 +6,12 @@
   Using units and dimensions in a type-checked fashion, also some graphs
 - [Hakaru, embedded probabilistic DSL](http://indiana.edu/~ppaml/HakaruTutorial.html)
 - [Homophony groups](http://nbviewer.ipython.org/github/gibiansky/blog/blob/master/posts/homophony-groups/post.ipynb)
+- [Arrays and imperative programming](http://nbviewer.ipython.org/github/Tweety-FER/puh-ta/blob/master/ArraysAndImperative.ipynb)
+- [Parsec](http://nbviewer.ipython.org/github/Tweety-FER/puh-ta/blob/master/Parsec.ipynb)
+- [Copy/Paste puzzle](http://nbviewer.ipython.org/github/rampion/CopyPastePuzzle/blob/48601b6c7fa65039d6412db6551d0367cbc7bb9a/CopyPastePuzzle.ipynb)
+- [Understanding Applicative](http://nbviewer.ipython.org/github/Tweety-FER/puh-ta/blob/5ac9cb89063ec02905562c85f58669ef59786d7a/Applicative.ipynb)
+- [Finger trees](http://nbviewer.ipython.org/github/gibiansky/blog/blob/6e66741a7b53c535c2019e786173dd4e3b15a0c7/posts/finger-trees/files/Finger-Trees.ipynb)
+- [Functional images](http://nbviewer.ipython.org/github/hansroland/FunctionalImages/blob/master/notebooks/FunctionalImages.ipynb)
 
 # Using IHaskell
 
