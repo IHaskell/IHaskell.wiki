@@ -12,6 +12,7 @@
 - [Understanding Applicative](http://nbviewer.ipython.org/github/Tweety-FER/puh-ta/blob/5ac9cb89063ec02905562c85f58669ef59786d7a/Applicative.ipynb)
 - [Finger trees](http://nbviewer.ipython.org/github/gibiansky/blog/blob/6e66741a7b53c535c2019e786173dd4e3b15a0c7/posts/finger-trees/files/Finger-Trees.ipynb)
 - [Functional images](http://nbviewer.ipython.org/github/hansroland/FunctionalImages/blob/master/notebooks/FunctionalImages.ipynb)
+- [K corrections](http://nbviewer.ipython.org/github/DougBurke/astro-haskell/blob/master/finished/k%20corrections%20with%20a%20dimensional%20twist.ipynb)
 
 # Using IHaskell
 
