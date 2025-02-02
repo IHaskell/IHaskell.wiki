@@ -4,7 +4,6 @@
   a Haskell DSL for deep learning networks
 - [Haskell and cosmology](http://nbviewer.ipython.org/github/houshuang/astro-haskell/blob/stian/notebooks/angular%20diameter%20distance.ipynb)<br>
   Using units and dimensions in a type-checked fashion, also some graphs
-- [Hakaru, embedded probabilistic DSL](http://indiana.edu/~ppaml/HakaruTutorial.html)
 - [Homophony groups](http://nbviewer.ipython.org/github/gibiansky/blog/blob/master/posts/homophony-groups/post.ipynb)
 - [Arrays and imperative programming](http://nbviewer.ipython.org/github/Tweety-FER/puh-ta/blob/master/ArraysAndImperative.ipynb)
 - [Parsec](http://nbviewer.ipython.org/github/Tweety-FER/puh-ta/blob/master/Parsec.ipynb)
